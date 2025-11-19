@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 299a234e50523c54a87b2a8f2e6bc8ab
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 305763
+  packageName: Spooky Prop Set
+  packageVersion: 1.0
+  assetPath: Assets/LoafbrrAssets/SpookyPropSet/Material/ORM_Shader_withAlpha.shadergraph
+  uploadId: 718643
